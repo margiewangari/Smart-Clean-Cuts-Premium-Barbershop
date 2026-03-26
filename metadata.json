@@ -1,0 +1,5 @@
+{
+  "name": "Smart Cuts - Modern Barber Shop",
+  "description": "Premium grooming experience in Kasarani Sunton, Nairobi. Sharp cuts, smart style, and professional barbers.",
+  "requestFramePermissions": ["geolocation"]
+}
